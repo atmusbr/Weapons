@@ -1,0 +1,33 @@
+### G36B
+
+w_ar_g36bblackwhiteflay
+g36bblackwhite_mag1
+WEAPON_G3BBLACKWHITEFLAY
+fireflayeffectg36b
+effectflayg36b
+
+### GLOCK
+
+w_pi_glockblackwhiteflay
+glockblackwhite_mag1
+WEAPON_PI_BLACKWHITEGLOCKFLAY
+fireflayeffectglock
+
+### FACA
+
+w_me_knifeblackwhiteflay
+fxeffectnany.ypt
+effectflay.ydr
+WEAPON_KNIFEBLACKWHITEFLAY
+
+### M4A1
+
+w_ar_m4a1blackwhiteflay
+m4a1blackwhite_mag1
+WEAPON_M4A1BLACKWHITEFLAY
+
+### MICRO
+
+w_sb_microblackwhiteflay
+microblackwhite_mag1
+WEAPON_SMG_MICROBLACKWHITEFLAY

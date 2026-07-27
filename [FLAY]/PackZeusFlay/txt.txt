@@ -1,0 +1,87 @@
+### FACA
+
+karambit_zeusflay_camo1
+karambit_zeusflay
+WEAPON_KZEUSFLAY
+
+#### G36_ZEUS
+
+w_ar_g36zeusflay
+w_ar_g36zeusflay_mag1
+w_ar_g36zeusflay_camo1
+WEAPON_G3ZEUSFLAY
+
+
+#### FIVE_ZEUS
+
+w_ar_fivezeusflay
+w_ar_fivezeusflay_mag1
+w_ar_fivezeusflay_camo1
+WEAPON_FIVEZEUSFLAY
+
+
+#### MTAR
+
+w_ar_mtarzeusflay
+w_ar_mtarzeusflay_camo1
+w_ar_mtarzeusflay_mag1
+WEAPON_MTARZEUSFLAY
+
+
+#### AP
+
+w_pi_appistolzeusflay
+w_pi_appistolzeusflay_camo1
+w_pi_appistolzeusflay_mag1
+WEAPON_PI_APZEUSFLAY
+
+
+#### MP5
+
+w_ar_mp5zeusflay
+w_ar_mp5zeusflay_camo1
+w_ar_mp5zeusflay_mag1
+WEAPON_MP5ZEUSFLAY
+
+
+#### TACO
+
+w_ar_tacozeusflay
+w_ar_tacozeusflay_fire
+WEAPON_TACOZEUSFLAY
+
+#### M16
+
+w_ar_m16zeusflay
+w_ar_m16zeusflay_camo1
+w_ar_m16zeusflay_mag1
+WEAPON_M16ZEUSFLAY
+
+
+### FALL
+
+w_ar_fallzeusflay
+w_ar_fallzeusflay_camo1
+w_ar_fallzeusflay_mag1
+WEAPON_FALLZEUSFLAY
+
+#### AK
+
+w_ar_akzeusflay
+w_ar_akzeusflay_camo1
+w_ar_akzeusflay_mag1
+WEAPON_AKZEUSFLAY
+
+#### M4A4
+
+w_ar_m4a4zeusflay
+w_ar_m4a4zeusflay_mag1
+w_ar_m4a4zeusflay_camo1
+WEAPON_M4A4ZEUSFLAY
+
+#### M4A1
+
+w_ar_m4a1zeusflay
+w_ar_m4a1zeusflay_mag1
+w_ar_m4a1zeusflay_camo1
+WEAPON_M4A1ZEUSFLAY

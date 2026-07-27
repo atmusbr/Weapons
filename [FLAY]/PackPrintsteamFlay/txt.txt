@@ -1,0 +1,35 @@
+### AK
+
+w_ar_akprintsteamflay
+w_ar_akprintsteamflay_mag1
+WEAPON_AKPRINTSTEAMFLAY
+
+### G36
+
+w_ar_g36printsteamflay
+w_ar_g36printsteamflay_mag1
+WEAPON_G36PRINTSTEAMFLAY
+
+
+### GLOCK
+
+w_ar_glockprintsteamflay
+w_ar_glockprintsteamflay_mag1
+WEAPON_GLOCKPRINTSTEAMFLAY
+
+### FACA
+
+w_me_knifeprintsteamflay
+WEAPON_KNIFEPRINTSTEAMFLAY
+
+### M4
+
+w_ar_m4printsteamflay
+w_ar_m4printsteamflay_mag1
+WEAPON_M4MK2PRINTSTEAMFLAY
+
+### MTAR
+
+w_sb_mtarprintsteamflay
+w_sb_mtarprintsteamflay_mag1
+WEAPON_MTARPRINTSTEAMFLAY

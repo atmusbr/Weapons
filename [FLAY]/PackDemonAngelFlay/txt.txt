@@ -1,0 +1,47 @@
+PackDemonAngelFlay
+
+
+#### AK
+
+w_ar_akdangeldemonflay
+w_ar_akdangeldemonflay_mag1
+w_ar_akdangeldemonflay_camo
+flay@w_ar_akdangeldemonflay_camo1
+
+WEAPON_AKANGELDEMONFLAY
+
+
+#### GLOCK
+
+w_ar_glockrajadademonangelflay
+w_ar_glockrajadademonangelflay_mag1
+w_ar_glockrajadademonangelflay_camo1
+flay@w_ar_glockrajadademonangelflay_camo1
+
+WEAPON_GLOCKRAJADADEMONANGELFLAY
+
+
+#### MP5
+
+w_ar_mp5angeldemonflay
+w_ar_mp5angeldemonflay_mag1
+w_ar_mp5angeldemonflay_camo1
+flay@w_ar_mp5angeldemonflay_camo1
+
+WEAPON_MP5ANGELDEMONFLAY
+
+
+#### SIG
+
+w_ar_g36sdemonangelflay
+w_ar_g36sdemonangelflay_mag1
+w_ar_g36sdemonangelflay_camo1
+flay@w_ar_g36sdemonangelflay_camo1
+
+WEAPON_G36SDEMONANGELFLAY
+
+### KARAMBIT
+
+w_karambitdemonangelflay
+w_karambitdemonangelflay_att
+WEAPON_KDEMONANGELFLAY
